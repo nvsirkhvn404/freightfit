@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,city,state,dock_count,daily_capacity_shipments,operational_since
+WH01,Mumbai Hub,Mumbai,Maharashtra,18,150,2016-04-11
+WH02,Delhi Hub,Delhi,Delhi,20,155,2015-08-03
+WH03,Bengaluru Hub,Bengaluru,Karnataka,14,125,2017-01-16
+WH04,Chennai Hub,Chennai,Tamil Nadu,12,95,2017-09-25
+WH05,Kolkata Hub,Kolkata,West Bengal,10,85,2018-06-04
+WH06,Hyderabad Hub,Hyderabad,Telangana,11,85,2019-02-18
+WH07,Ahmedabad Hub,Ahmedabad,Gujarat,9,80,2019-11-07
+WH08,Nagpur Hub,Nagpur,Maharashtra,6,55,2020-07-13
